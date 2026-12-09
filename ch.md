@@ -10,6 +10,7 @@ Below is a list of known community hosters. Please note that we are not responsi
 - [Hostinger](https://www.hostinger.com/applications/hortusfox)
 - [Railway](https://railway.com/deploy/hortusfox--hortusfox)
 - [ElfHosted](https://store.elfhosted.com/product/hortusfox/)
+- [Weeny Cloud](https://weeny.cloud/deploy/hortusfox)
 
 <p><hr/></p>
 
