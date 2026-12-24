@@ -10,6 +10,8 @@ In order to be able to use the API feature, you need to enable it in your admin 
 You can then use the generated API key from your third party software to perform API queries. You can also deactivate an API key or entirely remove it.
 You can generate as many API keys as you want. 
 
+You can also specify whether an API key shall have admin privileges. Likewise to the admin/user privilege architecture, API keys with admin privileges can perform admin tasks, while user privileged API keys can do workspace usage related tasks. 
+
 **IMPORTANT**: Although not explicitly specified in the below endpoints, you must provide a parameter `token` for each API call providing your API token:
 ```
 ?token=(your API token)
